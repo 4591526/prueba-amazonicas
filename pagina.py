@@ -1209,7 +1209,7 @@ opciones = option_menu(
         "people",
         "megaphone",
         "mortarboard",
-        "cash"
+        "cash",
         "info-circle"
     ],
     menu_icon="cast",
@@ -1285,6 +1285,47 @@ elif opciones == menus[idioma]["Pago"]:
     df_tarifas = pd.DataFrame(
         datos["filas"],
         columns=datos["columnas"]
+    )
+
+    st.markdown(
+        """
+        <style>
+        div[data-testid="stTable"] {
+            width: 100%;
+        }
+
+        div[data-testid="stTable"] table {
+            width: 100%;
+            border-collapse: collapse;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        div[data-testid="stTable"] thead tr th {
+            background-color: #7f3213 !important;
+            color: white !important;
+            font-weight: bold !important;
+            text-align: center !important;
+            padding: 14px !important;
+            border: 1px solid #7f3213 !important;
+        }
+
+        div[data-testid="stTable"] tbody tr td {
+            padding: 12px !important;
+            border: 1px solid #e0d5ce !important;
+            color: #333333 !important;
+        }
+
+        div[data-testid="stTable"] tbody tr:nth-child(even) {
+            background-color: #f5eee9 !important;
+        }
+
+        div[data-testid="stTable"] tbody tr:nth-child(odd) {
+            background-color: #ffffff !important;
+        }
+        </style>
+        """,
+        unsafe_allow_html=True
     )
 
     st.table(df_tarifas)
