@@ -1280,8 +1280,6 @@ elif opciones == menus[idioma]["Tarifa"]:
 
     datos = tarifas[idioma]
 
-    st.markdown(f"### {datos['titulo']}")
-
     df_tarifas = pd.DataFrame(
         datos["filas"],
         columns=datos["columnas"]
