@@ -1146,6 +1146,59 @@ convocatoria_4 = {
     }
 }
 
+tarifas = {
+    "Español": {
+        "titulo": "Tarifas",
+        "columnas": [
+            "Categoría",
+            "Con presentación oral/poster",
+            "Sin presentación"
+        ],
+        "filas": [
+            ["Profesor(a)/Investigador(a)", "US$ 60", "US$ 40"],
+            ["Estudiante de universidad sudamericana", "US$ 20", "US$ 15"],
+            ["Estudiante de otra región (no universidad sudamericana)", "US$ 30", "US$ 25"],
+            ["Investigador(a) indígena, profesor(a) de educación básica", "US$ 10", "—"],
+            ["1 Curso intensivo", "US$ 15", "—"],
+            ["2 Cursos intensivos", "US$ 25", "—"]
+        ]
+    },
+
+    "English": {
+        "titulo": "Fees",
+        "columnas": [
+            "Category",
+            "With Paper/Poster presentation",
+            "Without presentation"
+        ],
+        "filas": [
+            ["Professor/Researcher", "US$ 60", "US$ 40"],
+            ["Students from South American university", "US$ 20", "US$ 15"],
+            ["Students from elsewhere (not South American university)", "US$ 30", "US$ 25"],
+            ["Indigenous researcher, basic education teacher", "US$ 10", "—"],
+            ["1 Intensive course", "US$ 15", "—"],
+            ["2 Intensive courses", "US$ 25", "—"]
+        ]
+    },
+
+    "Português": {
+        "titulo": "Taxas",
+        "columnas": [
+            "Categoria",
+            "Com apresentação oral/pôster",
+            "Sem apresentação"
+        ],
+        "filas": [
+            ["Professor(a)/Pesquisador(a)", "US$ 60", "US$ 40"],
+            ["Estudantes da universidade sul-americana", "US$ 20", "US$ 15"],
+            ["Estudantes de outros lugares (não universidade sul-americana)", "US$ 30", "US$ 25"],
+            ["Pesquisador(a) indígena, professor(a) de educação básica", "US$ 10", "—"],
+            ["1 Curso intensivo", "US$ 15", "—"],
+            ["2 Cursos intensivos", "US$ 25", "—"]
+        ]
+    }
+}
+
 opciones = option_menu(
     menu_title=None,
     options=opciones_menu,
@@ -1156,6 +1209,7 @@ opciones = option_menu(
         "people",
         "megaphone",
         "mortarboard",
+        "cash"
         "info-circle"
     ],
     menu_icon="cast",
@@ -1221,6 +1275,19 @@ elif opciones == menus[idioma]["Programación"]:
 elif opciones == menus[idioma]["Organizadores"]: 
   st.header(menus[idioma]["Organizadores"]) 
   st.write("Información sobre Organizadores") 
+
+elif opciones == menus[idioma]["Pago"]:
+
+    datos = tarifas[idioma]
+
+    st.markdown(f"### {datos['titulo']}")
+
+    df_tarifas = pd.DataFrame(
+        datos["filas"],
+        columns=datos["columnas"]
+    )
+
+    st.table(df_tarifas)
     
 elif opciones == menus[idioma]["Convocatoria"]:
     st.markdown(f"""<h2 style="color:#7f3213; text-align:center; font-size:35px;">{convocatoria_3[idioma]["Titulo"]}</h2>""",unsafe_allow_html=True)
@@ -1530,68 +1597,6 @@ elif opciones == menus[idioma]["Convocatoria"]:
         unsafe_allow_html=True
     )
 
-tarifas = {
-    "Español": {
-        "titulo": "Tarifas",
-        "columnas": [
-            "Categoría",
-            "Con presentación oral/poster",
-            "Sin presentación"
-        ],
-        "filas": [
-            ["Profesor(a)/Investigador(a)", "US$ 60", "US$ 40"],
-            ["Estudiante de universidad sudamericana", "US$ 20", "US$ 15"],
-            ["Estudiante de otra región (no universidad sudamericana)", "US$ 30", "US$ 25"],
-            ["Investigador(a) indígena, profesor(a) de educación básica", "US$ 10", "—"],
-            ["1 Curso intensivo", "US$ 15", "—"],
-            ["2 Cursos intensivos", "US$ 25", "—"]
-        ]
-    },
 
-    "English": {
-        "titulo": "Fees",
-        "columnas": [
-            "Category",
-            "With Paper/Poster presentation",
-            "Without presentation"
-        ],
-        "filas": [
-            ["Professor/Researcher", "US$ 60", "US$ 40"],
-            ["Students from South American university", "US$ 20", "US$ 15"],
-            ["Students from elsewhere (not South American university)", "US$ 30", "US$ 25"],
-            ["Indigenous researcher, basic education teacher", "US$ 10", "—"],
-            ["1 Intensive course", "US$ 15", "—"],
-            ["2 Intensive courses", "US$ 25", "—"]
-        ]
-    },
 
-    "Português": {
-        "titulo": "Taxas",
-        "columnas": [
-            "Categoria",
-            "Com apresentação oral/pôster",
-            "Sem apresentação"
-        ],
-        "filas": [
-            ["Professor(a)/Pesquisador(a)", "US$ 60", "US$ 40"],
-            ["Estudantes da universidade sul-americana", "US$ 20", "US$ 15"],
-            ["Estudantes de outros lugares (não universidade sul-americana)", "US$ 30", "US$ 25"],
-            ["Pesquisador(a) indígena, professor(a) de educação básica", "US$ 10", "—"],
-            ["1 Curso intensivo", "US$ 15", "—"],
-            ["2 Cursos intensivos", "US$ 25", "—"]
-        ]
-    }
-}
 
-elif menu == menus[idioma]["Pago"]:
-
-    datos = tarifas[idioma]
-
-    st.markdown(f"### {datos['titulo']}")
-
-    df_tarifas = pd.DataFrame(
-        datos["filas"],
-        columns=datos["columnas"]
-    )
-
-    st.table(df_tarifas)
