@@ -120,11 +120,11 @@ with col3:
 idioma = st.session_state.idioma
 
 menus = { "Español": {"Evento": "Evento", "Amazonicas": "Amazonicas", "Programación": "Programación", "Organizadores": "Organizadores", 
-                      "Convocatoria": "Convocatoria de resúmenes", "Cursos": "Cursos", "Información": "Información"}, 
+                      "Convocatoria": "Convocatoria de resúmenes", "Cursos": "Cursos", "Pago": "Pago", "Información": "Información"}, 
          "English": {"Evento": "Event", "Amazonicas": "Amazonicas", "Programación": "Program", "Organizadores": "Organizers",
-                     "Convocatoria": "Call for abstracts", "Cursos": "Courses", "Información": "Information"}, 
+                     "Convocatoria": "Call for abstracts", "Cursos": "Courses", "Pago": "Payment", "Información": "Information"}, 
          "Português": {"Evento": "Evento", "Amazonicas": "Amazonicas", "Programación": "Programação", "Organizadores": "Organizadores",
-                       "Convocatoria": "Chamada para resumos", "Cursos": "Coursos", "Información": "Informações"} }
+                       "Convocatoria": "Chamada para resumos", "Cursos": "Coursos", "Pago": "Pagamento", "Información": "Informações"} }
 
 opciones_menu = [
     menus[idioma]["Evento"],
@@ -133,6 +133,7 @@ opciones_menu = [
     menus[idioma]["Organizadores"],
     menus[idioma]["Convocatoria"],
     menus[idioma]["Cursos"],
+    menus[idioma]["Pago"],
     menus[idioma]["Información"]
 ]
 
