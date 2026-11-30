@@ -1500,29 +1500,51 @@ elif opciones == menus[idioma]["Organizadores"]:
     )
 
     # Comité Local
-    st.markdown(f"### {datos['comite_local']['titulo']}")
-    for miembro in datos["comite_local"]["miembros"]:
-        st.markdown(f"- {miembro}")
+    st.markdown(
+        f'<div class="titulo-comite">{datos["comite_local"]["titulo"]}</div>',
+        unsafe_allow_html=True
+    )
 
-    st.divider()
+    for miembro in datos["comite_local"]["miembros"]:
+        st.markdown(
+            f'<div class="miembro-comite">• {miembro}</div>',
+            unsafe_allow_html=True
+        )
+
+    st.markdown('<hr class="separador-comite">', unsafe_allow_html=True)
 
     # Comité Permanente
-    st.markdown(f"### {datos['comite_permanente']['titulo']}")
-    for miembro in datos["comite_permanente"]["miembros"]:
-        st.markdown(f"- {miembro}")
+    st.markdown(
+        f'<div class="titulo-comite">{datos["comite_permanente"]["titulo"]}</div>',
+        unsafe_allow_html=True
+    )
 
-    st.divider()
+    for miembro in datos["comite_permanente"]["miembros"]:
+        st.markdown(
+            f'<div class="miembro-comite">• {miembro}</div>',
+            unsafe_allow_html=True
+        )
+
+    st.markdown('<hr class="separador-comite">', unsafe_allow_html=True)
 
     # Comité Científico
-    st.markdown(f"### {datos['comite_cientifico']['titulo']}")
+    st.markdown(
+        f'<div class="titulo-comite">{datos["comite_cientifico"]["titulo"]}</div>',
+        unsafe_allow_html=True
+    )
 
     for simposio in datos["comite_cientifico"]["simposios"]:
-        st.markdown(f"**{simposio['titulo']}**")
+
+        st.markdown(
+            f'<div class="titulo-simposio">{simposio["titulo"]}</div>',
+            unsafe_allow_html=True
+        )
+
         for miembro in simposio["miembros"]:
-            st.markdown(f"- {miembro}")
-
-
-
+            st.markdown(
+                f'<div class="miembro-comite">• {miembro}</div>',
+                unsafe_allow_html=True
+            )
 
 elif opciones == menus[idioma]["Tarifa"]:
 
