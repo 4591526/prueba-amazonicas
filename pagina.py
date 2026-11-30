@@ -1199,6 +1199,188 @@ tarifas = {
     }
 }
 
+organizadores = {
+    "Español": {
+        "comite_local": {
+            "titulo": "Comité Local",
+            "miembros": [
+                "Jaime Peña, Pontificia Universidad Católica del Perú",
+                "Rosa Luisa Gonzales, Pontificia Universidad Católica del Perú",
+                "Adriano Ingunza, Pontificia Universidad Católica del Perú",
+                "Zoe Poirier, Universidad de Leiden",
+                "Carlos Barrientos, Universidad de Leipzig"
+            ]
+        },
+        "comite_permanente": {
+            "titulo": "Comité Permanente",
+            "miembros": [
+                "Katarzyna (Kasia) Wojtylak, Universidad de Varsovia",
+                "Isabella Coutinho, Universidad Estatal de Roraima",
+                "Ana Vilacy Galucio, Museo Paraense Emilio Goeldi",
+                "Zachary O’Hagan, Universidad de California en Berkeley"
+            ]
+        },
+        "comite_cientifico": {
+            "titulo": "Comité Científico",
+            "simposios": [
+                {
+                    "titulo": "Simposio general",
+                    "miembros": [
+                        "Elder Lanes (Universidad Federal de Roraima)",
+                        "Kasia Wojtylak (Universidad de Varsovia)",
+                        "Sidi Facundes (Universidad Federal de Pará)"
+                    ]
+                },
+                {
+                    "titulo": "Simposio de fonología",
+                    "miembros": [
+                        "Spike Gildea (Universidad de Oregon)",
+                        "Uli Reich (Universidad Libre de Berlín)",
+                        "Sebastian Drude (Museo Paraense Emilio Goeldi)"
+                    ]
+                },
+                {
+                    "titulo": "Simposio de morfosintaxis",
+                    "miembros": [
+                        "Luciana Storto (Universidad de Sao Paulo)",
+                        "Suzi Lima (Universidad de Toronto)"
+                    ]
+                },
+                {
+                    "titulo": "Simposio de lenguaje y sociedad",
+                    "miembros": [
+                        "Bernat Bardagil (Universidad de Leiden)",
+                        "Héloïse Calame (Universidad de Helsinki)",
+                        "Carla Daniele Costa (Universidad Federal de Pará)",
+                        "Ana Vilacy Galucio (Museo Paraense Emilio Goeldi)",
+                        "Alba Hermida Rodríguez (Universidad de Leiden)"
+                    ]
+                }
+            ]
+        }
+    },
+
+    "English": {
+        "comite_local": {
+            "titulo": "Local Committee",
+            "miembros": [
+                "Jaime Peña, Pontifical Catholic University of Peru",
+                "Rosa Luisa Gonzales, Pontifical Catholic University of Peru",
+                "Adriano Ingunza, Pontifical Catholic University of Peru",
+                "Zoe Poirier, Leiden University",
+                "Carlos Barrientos, University of Leipzig"
+            ]
+        },
+        "comite_permanente": {
+            "titulo": "Permanent Committee",
+            "miembros": [
+                "Katarzyna (Kasia) Wojtylak, University of Warsaw",
+                "Isabella Coutinho, State University of Roraima",
+                "Ana Vilacy Galucio, Emilio Goeldi Museum",
+                "Zachary O’Hagan, University of California, Berkeley"
+            ]
+        },
+        "comite_cientifico": {
+            "titulo": "Scientific Committee",
+            "simposios": [
+                {
+                    "titulo": "General symposium",
+                    "miembros": [
+                        "Elder Lanes (Federal University of Roraima)",
+                        "Kasia Wojtylak (University of Warsaw)",
+                        "Sidi Facundes (Federal University of Pará)"
+                    ]
+                },
+                {
+                    "titulo": "Phonology symposium",
+                    "miembros": [
+                        "Spike Gildea (University of Oregon)",
+                        "Uli Reich (Free University of Berlin)",
+                        "Sebastian Drude (Emilio Goeldi Paraense Museum)"
+                    ]
+                },
+                {
+                    "titulo": "Morphosyntax symposium",
+                    "miembros": [
+                        "Luciana Storto (University of São Paulo)",
+                        "Suzi Lima (University of Toronto)"
+                    ]
+                },
+                {
+                    "titulo": "Symposium on language and society",
+                    "miembros": [
+                        "Bernat Bardagil (Leiden University)",
+                        "Héloïse Calame (University of Helsinki)",
+                        "Carla Daniele Costa (Federal University of Pará)",
+                        "Ana Vilacy Galucio (Emilio Goeldi Paraense Museum)",
+                        "Alba Hermida Rodríguez (Leiden University)"
+                    ]
+                }
+            ]
+        }
+    },
+
+    "Português": {
+        "comite_local": {
+            "titulo": "Comitê Local",
+            "miembros": [
+                "Jaime Peña, Pontifícia Universidade Católica do Peru",
+                "Rosa Luisa Gonzales, Pontifícia Universidade Católica do Peru",
+                "Adriano Ingunza, Pontifícia Universidade Católica do Peru",
+                "Zoe Poirier, Universidade de Leiden",
+                "Carlos Barrientos, Universidade de Leipzig"
+            ]
+        },
+        "comite_permanente": {
+            "titulo": "Comitê Permanente",
+            "miembros": [
+                "Katarzyna (Kasia) Wojtylak, Universidade de Varsóvia",
+                "Isabella Coutinho, Universidade Estadual de Roraima",
+                "Ana Vilacy Galucio, Museu Paraense Emílio Goeldi",
+                "Zachary O’Hagan, Universidade da Califórnia, Berkeley"
+            ]
+        },
+        "comite_cientifico": {
+            "titulo": "Comitê Científico",
+            "simposios": [
+                {
+                    "titulo": "Simpósio geral",
+                    "miembros": [
+                        "Elder Lanes (Universidade Federal de Roraima)",
+                        "Kasia Wojtylak (Universidade de Varsóvia)",
+                        "Sidi Facundes (Universidade Federal do Pará)"
+                    ]
+                },
+                {
+                    "titulo": "Simpósio de fonologia",
+                    "miembros": [
+                        "Spike Gildea (Universidade do Oregon)",
+                        "Uli Reich (Universidade Livre de Berlim)",
+                        "Sebastian Drude (Museu Paraense Emílio Goeldi)"
+                    ]
+                },
+                {
+                    "titulo": "Simpósio de morfossintaxe",
+                    "miembros": [
+                        "Luciana Storto (Universidade de São Paulo)",
+                        "Suzi Lima (Universidade de Toronto)"
+                    ]
+                },
+                {
+                    "titulo": "Simpósio sobre língua e sociedade",
+                    "miembros": [
+                        "Bernat Bardagil (Universidade de Leiden)",
+                        "Héloïse Calame (Universidade de Helsinque)",
+                        "Carla Daniele Costa (Universidade Federal do Pará)",
+                        "Ana Vilacy Galucio (Museu Paraense Emílio Goeldi)",
+                        "Alba Hermida Rodríguez (Universidade de Leiden)"
+                    ]
+                }
+            ]
+        }
+    }
+}
+
 opciones = option_menu(
     menu_title=None,
     options=opciones_menu,
@@ -1272,9 +1454,34 @@ elif opciones == menus[idioma]["Programación"]:
   st.header(menus[idioma]["Programación"]) 
   st.write("Información sobre Programación") 
 
-elif opciones == menus[idioma]["Organizadores"]: 
-  st.header(menus[idioma]["Organizadores"]) 
-  st.write("Información sobre Organizadores") 
+elif opciones == menus[idioma]["Organizadores"]:
+
+    datos = organizadores[idioma]
+
+    # Comité Local
+    st.markdown(f"### {datos['comite_local']['titulo']}")
+    for miembro in datos["comite_local"]["miembros"]:
+        st.markdown(f"- {miembro}")
+
+    st.divider()
+
+    # Comité Permanente
+    st.markdown(f"### {datos['comite_permanente']['titulo']}")
+    for miembro in datos["comite_permanente"]["miembros"]:
+        st.markdown(f"- {miembro}")
+
+    st.divider()
+
+    # Comité Científico
+    st.markdown(f"### {datos['comite_cientifico']['titulo']}")
+
+    for simposio in datos["comite_cientifico"]["simposios"]:
+        st.markdown(f"**{simposio['titulo']}**")
+        for miembro in simposio["miembros"]:
+            st.markdown(f"- {miembro}")
+
+
+
 
 elif opciones == menus[idioma]["Tarifa"]:
 
