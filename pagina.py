@@ -1481,7 +1481,7 @@ elif opciones == menus[idioma]["Organizadores"]:
 
         /* Texto de los integrantes */
         .miembro-comite {
-            color: #333333 !important;
+            color: #7f3213 !important;
             font-size: 16px;
             margin-left: 10px;
             margin-bottom: 8px;
