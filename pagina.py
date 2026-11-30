@@ -120,11 +120,11 @@ with col3:
 idioma = st.session_state.idioma
 
 menus = { "Español": {"Evento": "Evento", "Amazonicas": "Amazonicas", "Programación": "Programación", "Organizadores": "Organizadores", 
-                      "Convocatoria": "Convocatoria de resúmenes", "Cursos": "Cursos", "Pago": "Pago", "Información": "Información"}, 
+                      "Convocatoria": "Convocatoria de resúmenes", "Cursos": "Cursos", "Tarifa": "Tarifa", "Información": "Información"}, 
          "English": {"Evento": "Event", "Amazonicas": "Amazonicas", "Programación": "Program", "Organizadores": "Organizers",
-                     "Convocatoria": "Call for abstracts", "Cursos": "Courses", "Pago": "Payment", "Información": "Information"}, 
+                     "Convocatoria": "Call for abstracts", "Cursos": "Courses", "Tarifa": "	Fees", "Información": "Information"}, 
          "Português": {"Evento": "Evento", "Amazonicas": "Amazonicas", "Programación": "Programação", "Organizadores": "Organizadores",
-                       "Convocatoria": "Chamada para resumos", "Cursos": "Coursos", "Pago": "Pagamento", "Información": "Informações"} }
+                       "Convocatoria": "Chamada para resumos", "Cursos": "Coursos", "Tarifa": "Taxas", "Información": "Informações"} }
 
 opciones_menu = [
     menus[idioma]["Evento"],
@@ -133,7 +133,7 @@ opciones_menu = [
     menus[idioma]["Organizadores"],
     menus[idioma]["Convocatoria"],
     menus[idioma]["Cursos"],
-    menus[idioma]["Pago"],
+    menus[idioma]["Tarifa"],
     menus[idioma]["Información"]
 ]
 
@@ -1276,7 +1276,7 @@ elif opciones == menus[idioma]["Organizadores"]:
   st.header(menus[idioma]["Organizadores"]) 
   st.write("Información sobre Organizadores") 
 
-elif opciones == menus[idioma]["Pago"]:
+elif opciones == menus[idioma]["Tarifa"]:
 
     datos = tarifas[idioma]
 
