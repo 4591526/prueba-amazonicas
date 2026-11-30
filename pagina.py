@@ -1464,7 +1464,7 @@ elif opciones == menus[idioma]["Organizadores"]:
         /* Títulos de los comités */
         .titulo-comite {
             color: #7f3213 !important;
-            font-size: 24px;
+            font-size: 30px;
             font-weight: bold;
             margin-top: 20px;
             margin-bottom: 12px;
@@ -1473,7 +1473,7 @@ elif opciones == menus[idioma]["Organizadores"]:
         /* Subtítulos de los simposios */
         .titulo-simposio {
             color: #7f3213 !important;
-            font-size: 18px;
+            font-size: 25px;
             font-weight: bold;
             margin-top: 15px;
             margin-bottom: 8px;
@@ -1482,7 +1482,7 @@ elif opciones == menus[idioma]["Organizadores"]:
         /* Texto de los integrantes */
         .miembro-comite {
             color: #7f3213 !important;
-            font-size: 16px;
+            font-size: 18px;
             margin-left: 10px;
             margin-bottom: 8px;
         }
