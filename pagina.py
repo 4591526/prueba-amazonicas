@@ -1458,6 +1458,47 @@ elif opciones == menus[idioma]["Organizadores"]:
 
     datos = organizadores[idioma]
 
+    st.markdown(
+        """
+        <style>
+        /* Títulos de los comités */
+        .titulo-comite {
+            color: #7f3213 !important;
+            font-size: 24px;
+            font-weight: bold;
+            margin-top: 20px;
+            margin-bottom: 12px;
+        }
+
+        /* Subtítulos de los simposios */
+        .titulo-simposio {
+            color: #7f3213 !important;
+            font-size: 18px;
+            font-weight: bold;
+            margin-top: 15px;
+            margin-bottom: 8px;
+        }
+
+        /* Texto de los integrantes */
+        .miembro-comite {
+            color: #333333 !important;
+            font-size: 16px;
+            margin-left: 10px;
+            margin-bottom: 8px;
+        }
+
+        /* Separadores */
+        .separador-comite {
+            border: none;
+            border-top: 1px solid #e0d5ce;
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+        </style>
+        """,
+        unsafe_allow_html=True
+    )
+
     # Comité Local
     st.markdown(f"### {datos['comite_local']['titulo']}")
     for miembro in datos["comite_local"]["miembros"]:
