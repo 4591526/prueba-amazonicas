@@ -1546,6 +1546,12 @@ elif opciones == menus[idioma]["Organizadores"]:
                 unsafe_allow_html=True
             )
 
+    col1, col2, col3 = st.columns(3)
+    
+    col1.image("departamento.png")
+    col2.image("facultad.png")
+    col3.image("especialidad.png")
+
 elif opciones == menus[idioma]["Tarifa"]:
 
     datos = tarifas[idioma]
