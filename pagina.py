@@ -120,11 +120,11 @@ with col3:
 idioma = st.session_state.idioma
 
 menus = { "Español": {"Evento": "Evento", "Amazonicas": "Amazonicas", "Programación": "Programación", "Organizadores": "Organizadores", 
-                      "Convocatoria": "Convocatoria de resúmenes", "Cursos": "Cursos", "Tarifa": "Tarifa", "Información": "Información"}, 
+                      "Convocatoria": "Convocatoria de resúmenes", "Cursos": "Cursos", "Inscripción": "Inscripción", "Información": "Información"}, 
          "English": {"Evento": "Event", "Amazonicas": "Amazonicas", "Programación": "Program", "Organizadores": "Organizers",
-                     "Convocatoria": "Call for abstracts", "Cursos": "Courses", "Tarifa": "	Fees", "Información": "Information"}, 
+                     "Convocatoria": "Call for abstracts", "Cursos": "Courses", "Inscripción": "Registration", "Información": "Information"}, 
          "Português": {"Evento": "Evento", "Amazonicas": "Amazonicas", "Programación": "Programação", "Organizadores": "Organizadores",
-                       "Convocatoria": "Chamada para resumos", "Cursos": "Coursos", "Tarifa": "Taxas", "Información": "Informações"} }
+                       "Convocatoria": "Chamada para resumos", "Cursos": "Coursos", "Inscripción": "Inscrição", "Información": "Informações"} }
 
 opciones_menu = [
     menus[idioma]["Evento"],
@@ -133,7 +133,7 @@ opciones_menu = [
     menus[idioma]["Organizadores"],
     menus[idioma]["Convocatoria"],
     menus[idioma]["Cursos"],
-    menus[idioma]["Tarifa"],
+    menus[idioma]["Inscripción"],
     menus[idioma]["Información"]
 ]
 
@@ -1556,7 +1556,7 @@ elif opciones == menus[idioma]["Organizadores"]:
     col2.image("grupo.png")
     col3.image("chana.png")
 
-elif opciones == menus[idioma]["Tarifa"]:
+elif opciones == menus[idioma]["Inscripción"]:
 
     datos = tarifas[idioma]
 
