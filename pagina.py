@@ -1547,10 +1547,14 @@ elif opciones == menus[idioma]["Organizadores"]:
             )
 
     col1, col2, col3 = st.columns(3)
-    
     col1.image("departamento.png")
     col2.image("facultad.png")
     col3.image("especialidad.png")
+
+    col1, col2, col3 = st.columns(3)
+    col1.image("maestria.png")
+    col2.image("grupo.png")
+    col3.image("chana.png")
 
 elif opciones == menus[idioma]["Tarifa"]:
 
