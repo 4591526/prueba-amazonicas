@@ -1547,7 +1547,14 @@ elif opciones == menus[idioma]["Organizadores"]:
             )
 
     col1, col2, col3 = st.columns(3)
-    col1.image("departamento.png")
+    col1.markdown("""
+    <div style="text-align: center;">
+        <img src="departamento.png"
+             style="width: 150px; 
+                    height: auto;
+                    pointer-events: none;">
+    </div>
+    """, unsafe_allow_html=True)
     col2.image("facultad.png")
     col3.image("especialidad.png")
 
