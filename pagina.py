@@ -1547,7 +1547,7 @@ elif opciones == menus[idioma]["Organizadores"]:
             )
 
     col1, col2, col3 = st.columns(3)
-    col1.st.image("departamento.png", width=150)
+    col1.image("departamento.png", width=150)
     col2.image("facultad.png")
     col3.image("especialidad.png")
 
