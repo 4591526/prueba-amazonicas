@@ -1550,7 +1550,7 @@ elif opciones == menus[idioma]["Organizadores"]:
     col1.markdown("""
     <div style="text-align: center;">
         <img src="departamento.png"
-             style="width: 150px; 
+             style="width: auto; 
                     height: auto;
                     pointer-events: none;">
     </div>
